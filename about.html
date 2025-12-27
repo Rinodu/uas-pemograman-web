@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tentang — Web Pemrograman</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Lewati ke konten</a>
+
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <div class="brand">
+        <div class="brand__logo" aria-hidden="true">WP</div>
+        <div>
+          <div class="brand__title">Web Pemrograman</div>
+          <div class="brand__subtitle">Website Materi Perkuliahan</div>
+        </div>
+      </div>
+
+      <nav class="topnav" aria-label="Navigasi utama">
+        <a class="topnav__link" href="index.html">Daftar Materi</a>
+        <a class="topnav__link is-active" href="about.html">Tentang</a>
+        <button id="themeBtn" class="btn btn--ghost" type="button" aria-label="Ubah tema">
+          <span class="btn__icon" aria-hidden="true">🌓</span>
+          <span class="btn__text">Tema</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container layout layout--single">
+    <section class="card">
+      <div class="card__header">
+        <h1 class="h1">Tentang Website</h1>
+        <p class="muted">Website statis untuk UAS Web Pemrograman, berfokus pada penyajian materi per pertemuan.</p>
+      </div>
+
+      <div class="content">
+        <h2 class="h2">Fitur</h2>
+        <ul class="list">
+          <li>Daftar materi 14 pertemuan</li>
+          <li>Pencarian & filter topik</li>
+          <li>Navigasi pertemuan sebelumnya/berikutnya</li>
+          <li>Tema gelap/terang (disimpan di localStorage)</li>
+          <li>Responsif (mobile–desktop)</li>
+        </ul>
+
+        <h2 class="h2">Cara Menjalankan</h2>
+        <ol class="list">
+          <li>Buka <strong>index.html</strong> langsung di browser.</li>
+          <li>Pilih pertemuan untuk membuka halaman materi.</li>
+        </ol>
+
+        <h2 class="h2">Catatan UAS</h2>
+        <p>
+          Tidak menggunakan database maupun pengolahan data dinamis server-side.
+          Semua konten disajikan statis melalui file HTML/CSS/JS.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© <span id="year"></span> • Website Materi Web Pemrograman</span>
+      <span class="muted">Statis • Tanpa database</span>
+    </div>
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
